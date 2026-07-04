@@ -1,0 +1,287 @@
+/* ===========================
+   GENERAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#f4f6f9;
+
+}
+
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+
+    box-shadow:0px 2px 10px rgba(0,0,0,.2);
+
+}
+
+.navbar-brand{
+
+    font-size:24px;
+
+    font-weight:bold;
+
+}
+
+.nav-link{
+
+    color:white !important;
+
+    margin-left:10px;
+
+}
+
+.nav-link:hover{
+
+    color:#ffd700 !important;
+
+}
+
+
+/* ===========================
+   CARDS
+=========================== */
+
+.card{
+
+    border:none;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+
+}
+
+.card-header{
+
+    font-weight:bold;
+
+}
+
+
+/* ===========================
+   DASHBOARD
+=========================== */
+
+.dashboard-card{
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+.dashboard-card h2{
+
+    font-size:35px;
+
+    font-weight:bold;
+
+}
+
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn{
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+}
+
+.btn-success:hover{
+
+    background:#198754;
+
+}
+
+.btn-danger:hover{
+
+    background:#bb2d3b;
+
+}
+
+.btn-primary:hover{
+
+    background:#0b5ed7;
+
+}
+
+
+/* ===========================
+   TABLE
+=========================== */
+
+.table{
+
+    background:white;
+
+}
+
+.table th{
+
+    text-align:center;
+
+}
+
+.table td{
+
+    vertical-align:middle;
+
+}
+
+
+/* ===========================
+   FORM
+=========================== */
+
+.form-control{
+
+    border-radius:8px;
+
+}
+
+.form-select{
+
+    border-radius:8px;
+
+}
+
+label{
+
+    font-weight:bold;
+
+    margin-bottom:5px;
+
+}
+
+
+/* ===========================
+   LOGIN & REGISTER
+=========================== */
+
+.login-box{
+
+    width:420px;
+
+    margin:70px auto;
+
+}
+
+.register-box{
+
+    width:450px;
+
+    margin:50px auto;
+
+}
+
+
+/* ===========================
+   ALERTS
+=========================== */
+
+.alert{
+
+    border-radius:8px;
+
+}
+
+
+/* ===========================
+   REPORT PAGE
+=========================== */
+
+canvas{
+
+    width:100% !important;
+
+    height:350px !important;
+
+}
+
+
+/* ===========================
+   PROFILE PAGE
+=========================== */
+
+.profile-card{
+
+    padding:20px;
+
+}
+
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    margin-top:50px;
+
+    padding:15px;
+
+    text-align:center;
+
+    color:#777;
+
+}
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.navbar-nav{
+
+    text-align:center;
+
+}
+
+.login-box,
+
+.register-box{
+
+    width:95%;
+
+}
+
+.card{
+
+    margin-bottom:20px;
+
+}
+
+.table{
+
+    font-size:14px;
+
+}
+
+}
